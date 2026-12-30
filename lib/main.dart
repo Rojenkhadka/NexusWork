@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:nexuswork/theme/theme_data.dart';
 
 import 'pages/splash_screen_page.dart';
 
@@ -15,10 +16,11 @@ class NexusWorkApp extends StatelessWidget {
       title: 'NexusWork',
       debugShowCheckedModeBanner: false,
       home: const SplashScreen(),
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFC2410C)),
-        useMaterial3: true,
-      ),
+      theme: getApplicationTheme(),
+      // theme: ThemeData(
+      //   colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFC2410C)),
+      //   useMaterial3: true,
+      // ),
     );
   }
 }
