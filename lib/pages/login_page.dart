@@ -101,7 +101,7 @@ class _LoginPageState extends State<LoginPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF7F8FA),
+      // backgroundColor: const Color(0xFFF7F8FA),
       body: SafeArea(
         child: Column(
           children: [
@@ -142,7 +142,7 @@ class _LoginPageState extends State<LoginPage> {
                               const Text(
                                 'Nepal Freelance Marketplace',
                                 style: TextStyle(
-                                  fontSize: 13,
+                                  fontSize: 15,
                                   color: AppColors.textGrey,
                                 ),
                               ),
@@ -163,7 +163,7 @@ class _LoginPageState extends State<LoginPage> {
                     const SizedBox(height: 6),
                     const Text(
                       'Log in to find work or hire local talent across Nepal.',
-                      style: TextStyle(fontSize: 16, color: AppColors.textGrey),
+                      style: TextStyle(fontSize: 15, color: AppColors.textGrey),
                     ),
                     const SizedBox(height: 36),
                     Form(

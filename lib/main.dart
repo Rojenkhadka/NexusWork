@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'pages/splash_page.dart';
+import 'pages/splash_screen_page.dart';
 
 void main() {
   runApp(const NexusWorkApp());
